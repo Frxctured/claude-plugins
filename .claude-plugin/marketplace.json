@@ -1,0 +1,16 @@
+{
+  "name": "roblox-claude-plugins",
+  "owner": { "name": "Frxctured" },
+  "metadata": {
+    "description": "Claude Code plugins and skills for Roblox development."
+  },
+  "plugins": [
+    {
+      "name": "vfxmith",
+      "source": { "source": "github", "repo": "Frxctured/roblox-vfxmith" },
+      "description": "Make Roblox VFX from a description or a video, using a library of real open-source effects.",
+      "category": "vfx",
+      "tags": ["roblox", "vfx", "particles", "luau", "studio"]
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
-  "name": "roblox-claude-plugins",
+  "name": "frxctured",
   "owner": { "name": "Frxctured" },
   "metadata": {
-    "description": "Claude Code plugins and skills for Roblox development."
+    "description": "Claude Code plugins for making games, mostly on Roblox."
   },
   "plugins": [
     {

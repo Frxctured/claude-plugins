@@ -1,12 +1,13 @@
-# roblox-claude-plugins
+# claude-plugins
 
-A Claude Code plugin marketplace for Roblox development.
+Frxctured's Claude Code plugin marketplace: plugins for making games, mostly on Roblox.
+They are shown on [frxctured.com](https://frxctured.com).
 
 ## Use
 
 ```
-/plugin marketplace add Frxctured/roblox-claude-plugins
-/plugin install vfxmith@roblox-claude-plugins
+/plugin marketplace add Frxctured/claude-plugins
+/plugin install vfxmith@frxctured
 ```
 
 ## Plugins
